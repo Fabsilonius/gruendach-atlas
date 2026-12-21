@@ -1,0 +1,9 @@
+﻿Jahrgang;Stufe;n;GT;TP;FP;FN;Precision;Recall;F1;IoU
+2022_unbelaubt;1  NDVI 0,10 roh;670;47;44;57;3;0,436;0,936;0,595;0,423
+2022_unbelaubt;2a NDVI + Plausibilisierung;670;47;43;54;4;0,443;0,915;0,597;0,426
+2022_unbelaubt;2b NDVI + vollstaendige Kaskade;670;47;27;9;20;0,75;0,574;0,651;0,482
+2022_unbelaubt;3  ML-Modell;670;47;43;9;4;0,827;0,915;0,869;0,768
+2024_belaubt;1  NDVI 0,10 roh;672;48;34;141;14;0,194;0,708;0,305;0,18
+2024_belaubt;2a NDVI + Plausibilisierung;672;48;27;98;21;0,216;0,562;0,312;0,185
+2024_belaubt;2b NDVI + vollstaendige Kaskade;672;48;7;16;41;0,304;0,146;0,197;0,109
+2024_belaubt;3  ML-Modell;672;48;42;7;6;0,857;0,875;0,866;0,764

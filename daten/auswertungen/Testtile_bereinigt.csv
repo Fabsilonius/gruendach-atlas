@@ -1,0 +1,4 @@
+﻿Modell;IoU gegen GT;% Matching Count;%FP Matching Count;% Matching Area;%FP Matching Area;GT Count;Pred Count;GT Area (m²);Pred Area (m²)
+Semantic;0,8448;82,9;34,84;89,25;5,96;813;574;131078,13;124400,55
+Instance;0,804;84,5;36,6;90,91;12,58;813;683;131078,13;136320,79
+SAMGeo3;0,8043;77,98;29,2;84,98;25,2;813;1137;131078,13;148915,39

@@ -1,0 +1,18 @@
+Jahrgangspaar;Aufnahmetyp;Vegetationszustand;Bezugsgeometrie;Gruendaecher A;Gruendaecher B;Abw. Objektzahl;Flaeche A;Flaeche B;Abw. Flaeche
+2022 -> 2024;TrueDOP -> DOP;unbelaubt -> belaubt;ALKIS-Umringe;241;205;-14,9 %;6,57 ha;6,07 ha;-7,7 %
+2022 -> 2024;TrueDOP -> DOP;unbelaubt -> belaubt;Dachflaechen + Fallback;242;205;-15,3 %;5,14 ha;4,96 ha;-3,4 %
+2022 -> 2025;TrueDOP -> DOP;unbelaubt -> unbelaubt;ALKIS-Umringe;241;65;-73,0 %;6,57 ha;1,07 ha;-83,8 %
+2022 -> 2025;TrueDOP -> DOP;unbelaubt -> unbelaubt;Dachflaechen + Fallback;242;61;-74,8 %;5,14 ha;0,98 ha;-81,0 %
+;;;;;;;;;
+Hinweis;Alle Werte fuer den durchgaengig vorhandenen Gebaeudebestand (in beiden ALKIS-Staenden gefuehrt, >= 20 m²).;;;;;;;;
+Hinweis;"Fuer 2025 liegt kein ALKIS-Stand vor; verwendet wurde der naechstliegende Stand 2026.";;;;;;;;
+;;;;;;;;;
+Modellausgabe ungeclippt (gesamtes Gebiet);;;;;;;;;
+2022 unbelaubt;TrueDOP;;;;;;25,15 ha;;
+2024 belaubt;DOP;;;;;;15,58 ha;;
+2025 unbelaubt;DOP;;;;;;3,29 ha;;
+;;;;;;;;;
+Inferenz-Vollstaendigkeit (Kontrolle);;;;;;;;;
+2022 unbelaubt;;;;4898 Polygone;63 von 71 Kacheln mit Fund;;;;
+2024 belaubt;;;;1734 Polygone;62 von 71 Kacheln mit Fund;;;;
+2025 unbelaubt;;;;663 Polygone;50 von 71 Kacheln mit Fund;alle 71 Kacheln Status ok;;;

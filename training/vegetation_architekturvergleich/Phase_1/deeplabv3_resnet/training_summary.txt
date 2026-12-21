@@ -1,0 +1,10 @@
+Training completed on: 2026-07-15 19:23:31
+Architecture: deeplabv3
+Encoder: resnet34
+Total epochs: 12
+Best validation IoU: 0.7218
+Final validation IoU: 0.6254
+Final validation F1: 0.6598
+Final validation Precision: 0.7608
+Final validation Recall: 0.7872
+Final validation loss: 0.0840

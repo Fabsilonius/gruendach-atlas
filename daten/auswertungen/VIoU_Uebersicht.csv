@@ -1,0 +1,11 @@
+﻿Phase;Architektur;Encoder;Epochen;V_IoU_final;V_IoU_best;Beste_Epoche;Spalte
+Phase 1;FPN;resnet34;12;0,8033;0,8033;12;Phase 1 | FPN + resnet34
+Phase 1;U-Net;resnet34;12;0,7905;0,7905;12;Phase 1 | U-Net + resnet34
+Phase 1;U-Net++;resnet34;12;0,7796;0,7796;12;Phase 1 | U-Net++ + resnet34
+Phase 1;DeepLabV3;resnet34;12;0,7647;0,768;10;Phase 1 | DeepLabV3 + resnet34
+Phase 2;FPN;resnet34;30;0,812;0,888;29;Phase 2 | FPN + resnet34
+Phase 2;U-Net;resnet34;30;0,8853;0,8853;30;Phase 2 | U-Net + resnet34
+Phase 3;FPN;efficientnet-b3;30;0,8898;0,9051;26;Phase 3 | FPN + efficientnet-b3
+Phase 3;FPN;resnet50;30;0,8049;0,8542;25;Phase 3 | FPN + resnet50
+Phase 3;U-Net;efficientnet-b3;30;0,8458;0,8458;30;Phase 3 | U-Net + efficientnet-b3
+Phase 3;U-Net;resnet50;30;0,8688;0,8689;28;Phase 3 | U-Net + resnet50

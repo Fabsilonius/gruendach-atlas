@@ -1,0 +1,23 @@
+# Datenquellen
+
+Stand der Abrufe: siehe Eintrag. Rohdaten sind nicht Teil dieses Repositorys.
+Lizenzen gelten je Datensatz; bitte beim jeweiligen Anbieter nachsehen.
+
+1. 3D-Gebäudemodell LoD3.0-HH Hamburg (Landesbetrieb Geoinformation und Vermessung (LGV), o. J.): Gebäudemodell mit Dachformen, Quelle des Dachflächendatensatzes. https://suche.transparenz.hamburg.de/dataset/3d-gebaeudemodell-lod3-0-hh-hamburg17 [Abruf: 18.10.2026]
+2. ALKIS-Gebäudeumringe Hamburg (LGV, 2026): Amtliche Gebäudegrundrisse mit Gebäude-ID, Grundlage für die Zusammenfassung der Dachteilflächen je Gebäude. https://suche.transparenz.hamburg.de/dataset/inspire-hh-gebaeude-alkis13 [Abruf: 27.10.2026] *(Angabe noch zu prüfen)*
+3. Dachflächen Hamburg (LGV, 2026): Dachteilflächen mit Neigung, Ausrichtung und Höhenlage, Datenstand Frühjahrsbefliegung 2022 (DE.HH.UP_DACHFLAECHEN), Bezugsgeometrie aller Flächenbilanzen. https://suche.transparenz.hamburg.de/dataset/dachflaechen-hamburg [Abruf: 18.10.2026]
+4. Digitale Orthophotos Hamburg, Jahrgang 2012, belaubt (LGV, 2012): https://suche.transparenz.hamburg.de/dataset/luftbilder-hamburg-dop-zeitreihe-belaubt5 [Abruf: 27.10.2026] *(Angabe noch zu prüfen)*
+5. Digitale Orthophotos Hamburg, Jahrgang 2017, unbelaubt (LGV, 2017): https://suche.transparenz.hamburg.de/dataset/luftbilder-hamburg-dop-zeitreihe-unbelaubt7 [Abruf: 27.10.2026]
+6. Digitale Orthophotos Hamburg, Jahrgang 2019, belaubt (LGV, 2019): https://suche.transparenz.hamburg.de/dataset/luftbilder-hamburg-dop-zeitreihe-belaubt5 [Abruf: 27.10.2026]
+7. Digitale Orthophotos Hamburg, Bodenauflösung 20 cm (DOP 20), Jahrgang 2020, belaubt (LGV, 2020): https://suche.transparenz.hamburg.de/dataset/luftbilder-hamburg-dop-zeitreihe-unbelaubt7 [Abruf: 27.10.2026] *(Angabe noch zu prüfen)*
+8. Digitale Orthophotos Hamburg, Bodenauflösung 20 cm (DOP 20), Jahrgang 2021, unbelaubt (LGV, 2021): https://suche.transparenz.hamburg.de/dataset/luftbilder-hamburg-dop-zeitreihe-unbelaubt7 [Abruf: 27.10.2026]
+9. Digitale Orthophotos Hamburg, Bodenauflösung 20 cm (DOP 20), Jahrgang 2022, unbelaubt, TrueDOP (LGV, 2022): https://suche.transparenz.hamburg.de/dataset/luftbilder-hamburg-dop-zeitreihe-unbelaubt7 [Abruf: 27.10.2026]
+10. Digitale Orthophotos Hamburg, Bodenauflösung 20 cm (DOP 20), Jahrgang 2022, belaubt (LGV, 2022): https://suche.transparenz.hamburg.de/dataset/digitale-orthophotos-belaubt-hamburg9 [Abruf: 27.10.2026] *(Angabe noch zu prüfen)*
+11. Digitale Orthophotos Hamburg, Bodenauflösung 20 cm (DOP 20), Frühjahrsbefliegung 2024, belaubt (LGV, 2024): https://suche.transparenz.hamburg.de/dataset/luftbilder-hamburg-dop-zeitreihe-belaubt5 [Abruf: 27.10.2026]
+12. Digitale Orthophotos Hamburg, Bodenauflösung 20 cm (DOP 20), Jahrgang 2025, unbelaubt (LGV, 2025): https://suche.transparenz.hamburg.de/dataset/luftbilder-hamburg-dop-zeitreihe-unbelaubt7 [Abruf: 27.10.2026]
+13. Digitale Orthophotos Hamburg, Bodenauflösung 20 cm (DOP 20), Jahrgang 2026, unbelaubt (LGV, 2026): https://suche.transparenz.hamburg.de/dataset/luftbilder-hamburg-dop-zeitreihe-unbelaubt7 [Abruf: 27.10.2026]
+14. OpenStreetMap-Gebäudeobjekte (building), Stand 08.09.2026 (OpenStreetMap-Mitwirkende, 2026): 344.604 Objekte im Gebiet Hamburg, Grundlage der Auszählung in Kapitel 3. © OpenStreetMap-Mitwirkende, ODbL. https://www.openstreetmap.org/copyright [Abruf: 8.9.2026]
+15. Sozialmonitoring Integrierte Stadtteilentwicklung, Statusindex, Berichtsjahr 2025 (Behörde für Stadtentwicklung und Wohnen (BSW), 2025): Bezugseinheit Statistisches Gebiet, WFS wfs_sozialmonitoring. https://suche.transparenz.hamburg.de/dataset/sozialmonitoring-integrierte-stadtteilentwicklung-hamburg-karte-gesamtindex20 [Abruf: 27.10.2026]
+16. Stadtklimaanalyse Hamburg 2023, Bewertung Siedlungs- und Verkehrsflächen nachts (Lufttemperatur 4 Uhr) und tags (PET 14 Uhr) (Behörde für Umwelt, Klima, Energie und Agrarwirtschaft (BUKEA), 2026): Bezugseinheit Block, WFS wfs_stadtklimaanalyse_hamburg_2023. https://suche.transparenz.hamburg.de/dataset/stadtklimaanalyse-hamburg-20237 [Abruf: 25.8.2026]
+17. Starkregengefahrenkarte Hamburg, Wassertiefe SRI 7 (außergewöhnlicher Starkregen), SRI 6 als Vergleich (Behörde für Umwelt, Klima, Energie und Agrarwirtschaft (BUKEA), 2024): Raster 1 m, WCS wcs_starkregengefahrenkarte. https://suche.transparenz.hamburg.de/dataset/starkregengefahrenkarte-hamburg6 [Abruf: 27.10.2026] *(Angabe noch zu prüfen)*
+18. Wilhelmsburger Gründach-Atlas (WGA), Version v6 (eigene Erhebung, 2026): Dachteilflächen mit Status begrünt bzw. Potenzial, Ergebnisdatensatz aus Kapitel 5. https://fabsilonius.github.io/gruendach-atlas-v6/ [Abruf: 27.10.2026]

@@ -1,0 +1,146 @@
+{
+  "version": "6.4",
+  "grundlage": "Modelllauf build_wga_v5.py + visuelle Nachkartierung",
+  "bestand": {
+    "2022": {
+      "gruendaecher": 222,
+      "gepruefte_gebaeude": 9051,
+      "nicht_bewertbar": 11,
+      "gruendach_dachflaeche_ha": 12.89,
+      "vegetation_ha": 5.84,
+      "vegetation_ha_bezug": {
+        "objekte": 193,
+        "hinweis": "nur modellbestätigte Objekte; für handkartierte Ergänzungen liegt keine Flächenmessung vor"
+      },
+      "herkunft": {
+        "modell_bestaetigt": 185,
+        "haendisch_ergaenzt": 28,
+        "modell_ungeprueft": 8,
+        "stichprobe_gefunden": 1
+      }
+    },
+    "2024": {
+      "gruendaecher": 233,
+      "gepruefte_gebaeude": 9078,
+      "nicht_bewertbar": 12,
+      "gruendach_dachflaeche_ha": 13.44,
+      "vegetation_ha": 5.78,
+      "vegetation_ha_bezug": {
+        "objekte": 204,
+        "hinweis": "nur modellbestätigte Objekte; für handkartierte Ergänzungen liegt keine Flächenmessung vor"
+      },
+      "herkunft": {
+        "modell_bestaetigt": 197,
+        "haendisch_ergaenzt": 26,
+        "modell_ungeprueft": 9,
+        "stichprobe_gefunden": 1
+      }
+    }
+  },
+  "veraenderung": {
+    "belegter_zugang": 9,
+    "davon_nachruestung": 8,
+    "davon_neubau": 1,
+    "belegter_rueckbau": 0,
+    "netto": 9,
+    "nachtrag_ohne_beleg": 1,
+    "gebaeude_2024_nicht_vorhanden": 1,
+    "ungeprueft_neu": 0,
+    "verfahren": "Fortschreibung: Abgang und Zugang nur mit Beleg"
+  },
+  "flaechenfortschreibung": {
+    "verfahren": "Flaechenmaßstab 2022 fortgeschrieben: Bestandsflaeche 2022 + belegte Zugaenge - belegte Abgaenge. Die Direktmessung 2024 ist wegen der Belaubung nicht mit 2022 vergleichbar.",
+    "gesamtdachflaeche_ha": 668.2,
+    "gesamtdachflaeche_quelle": "WGA_v5/build/dachflaechen_whb_2layer.parquet, Layer Roof + detail-terrace_Roof, 204.309 Teilflaechen, 2D-Flaeche",
+    "bestand_2022_ha": 5.84,
+    "zugang_ha": 0.29,
+    "abgang_ha": 0.0,
+    "fortgeschrieben_2024_ha": 6.13,
+    "direktmessung_2024_ha": 5.78,
+    "anteil_gesamtdach_2022_prozent": 0.87,
+    "anteil_gesamtdach_2024_fortgeschrieben_prozent": 0.92,
+    "belaubungsdrift": {
+      "identische_objekte": 179,
+      "flaeche_2022_ha": 5.72,
+      "flaeche_2024_ha": 4.57,
+      "abweichung_prozent": -20.2,
+      "hinweis": "gleiche Gebaeude, keine reale Veraenderung; misst allein den Effekt belaubt/unbelaubt"
+    },
+    "einschraenkungen": [
+      "Flaechenmessung liegt nur fuer modellbestaetigte Objekte vor: 193 von 222 (2022), 204 von 233 (2024). Die Werte sind Untergrenzen.",
+      "Der eine Abgang 2024 ist haendisch ergaenzt und ohne Flaechenmessung; er geht mit 0,0 ha in die Bilanz ein.",
+      "Vergleichswert Hamburg Wasser (Datenstand Februar 2025, Auswertungsgebiet Misch- und Regenwassersiele): Wilhelmsburg in der untersten Klasse 0,0-1,6 %."
+    ]
+  },
+  "vollstaendigkeit": {
+    "2022": {
+      "im_atlas": 222,
+      "geschaetzt_uebersehen": 30,
+      "intervall_95": [
+        1,
+        165
+      ],
+      "quote_prozent": 88.1
+    },
+    "2024": {
+      "im_atlas": 233,
+      "geschaetzt_uebersehen": 30,
+      "intervall_95": [
+        1,
+        166
+      ],
+      "quote_prozent": 88.6
+    }
+  },
+  "parameter": {
+    "mindestflaeche_m2": 20.0,
+    "gruendach_schwelle_prozent": 20.0,
+    "min_halbbreite_m": 1.5,
+    "min_kernanteil": 0.05,
+    "dach_layer": [
+      "Roof",
+      "detail-terrace_Roof"
+    ],
+    "dach_layer_gefiltert": [
+      "detail_Roof"
+    ],
+    "gartenlauben_ausgeschlossen": true,
+    "bezugsgeometrie": "Dachflaechen Hamburg, Gebaeudeebene, mit ALKIS-Fallback",
+    "bestandsermittlung": "visuell geprüft, 2024 fortgeschrieben",
+    "kartierregeln": "WGA_v5/nachkartierung/KARTIERREGELN.md"
+  },
+  "potenzial": {
+    "teilflaechen": 14377,
+    "gebaeude": 6419,
+    "flach": 8111,
+    "geneigt": 6266,
+    "aus_alkis_fallback": 404,
+    "bereits_begruent": 309,
+    "netto_ha": 347.4,
+    "freie_netto_ha": 337.4,
+    "alkis_stand": "2026",
+    "hinweis": "Modellstand, nicht nachkartiert; Neigung höchstens 30°",
+    "breitenfilter_m": 2.0,
+    "breitenfilter_entfernt": 700,
+    "breitenfilter_verfahren": "Negativer Puffer um 1.0 m in EPSG:25832; Flächen, die nirgends 2 m breit sind, entfallen als nicht begrünbar.",
+    "vor_breitenfilter": {
+      "teilflaechen": 15077
+    },
+    "neigungsfilter_grad": 30.0,
+    "neigungsfilter_entfernt": 608,
+    "vor_neigungsfilter": {
+      "teilflaechen": 15685
+    }
+  },
+  "anzeige": {
+    "hinweis": "Kennzahlen der Statistikkarten, abgestimmt auf Thesis Kap. 5.5 und Kolloquiumsfolien (finaler Datensatz). Fläche = begrünte Fläche; 2024 fortgeschrieben.",
+    "2022": {
+      "gruendaecher": 227,
+      "begruent_ha": 5.9
+    },
+    "2024": {
+      "gruendaecher": 236,
+      "begruent_ha": 6.19
+    }
+  }
+}

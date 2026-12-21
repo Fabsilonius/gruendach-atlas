@@ -1,0 +1,10 @@
+Training completed on: 2026-07-24 09:31:36
+Architecture: unet
+Encoder: efficientnet-b3
+Total epochs: 200
+Best validation IoU: 0.9393
+Final validation IoU: 0.9388
+Final validation F1: 0.9639
+Final validation Precision: 0.9692
+Final validation Recall: 0.9656
+Final validation loss: 0.0113

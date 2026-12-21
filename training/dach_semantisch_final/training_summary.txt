@@ -1,0 +1,10 @@
+Training completed on: 2026-07-10 10:02:30
+Architecture: fpn
+Encoder: efficientnet-b3
+Total epochs: 200
+Best validation IoU: 0.9048
+Final validation IoU: 0.9007
+Final validation F1: 0.9235
+Final validation Precision: 0.9433
+Final validation Recall: 0.9447
+Final validation loss: 0.0285

@@ -1,0 +1,5 @@
+﻿Verfahren;erkannt_ha;MatchArea;FPArea
+ML-Modell;3,08;85,2;15,0
+NDVI roh (0,10);4,99;67,9;58,2
+NDVI mit Filterkaskade;1,87;46,2;23,9
+Referenz;3,07;;

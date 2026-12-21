@@ -1,0 +1,5 @@
+Training completed on: 2026-07-10 17:23:36
+Total epochs: 200
+Best validation IoU: 0.8483
+Final validation IoU: 0.8483
+Final validation loss: 0.4617

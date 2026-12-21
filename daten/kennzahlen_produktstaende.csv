@@ -1,0 +1,7 @@
+version;bezugsgeometrie;schwelle_prozent;randfilter_halbbreite_m;gartenlauben_ausgeschlossen;gepruefte_gebaeude_2022;gruendaecher_2022;teilbegruent_2022;vegetation_ha_2022;gruendaecher_2024;teilbegruent_2024;vegetation_ha_2024;alkis_fallback_2022;potenzial_teilflaechen;potenzial_gebaeude;potenzial_netto_ha;randfilter_kernanteil;nicht_bewertbar_2022;nicht_bewertbar_2024;belegter_zugang;belegter_rueckbau;vollstaendigkeit_2022_prozent;vegetation_bezug_objekte_2022;vegetation_bezug_objekte_2024;gruendach_dachflaeche_ha_2022;gruendach_dachflaeche_ha_2024;dach_layer;dach_layer_gefiltert
+4.0;ALKIS-Gebaeudeumriss;25.0;kein;False;12959.0;244;0.0;6.57;210;0.0;6.17;0.0;3633;3633;203.7;;;;;;;;;;;;
+5.1;Dachflaechen Hamburg, Gebaeudeebene, mit ALKIS-Fallback;25.0;kein;True;9488.0;228;0.0;5.12;205;0.0;5.06;703.0;14823;6575;348.8;;;;;;;;;;;;
+5.2;Dachflaechen Hamburg, Gebaeudeebene, mit ALKIS-Fallback;20.0;1.5;True;9013.0;225;40.0;5.2;211;13.0;5.23;669.0;14823;6575;348.8;0.05;;;;;;;;;;;
+5.3;Dachflaechen Hamburg, Gebaeudeebene, mit ALKIS-Fallback;20.0;1.5;True;;221;;4.39;231;;4.78;;14823;6575;348.8;0.05;8.0;7.0;12.0;3.0;78.6;186.0;198.0;11.01;11.53;;
+5.4;Dachflaechen Hamburg, Gebaeudeebene, mit ALKIS-Fallback;20.0;1.5;True;;225;;5.16;234;;5.2;;14848;6583;351.3;0.05;11.0;12.0;12.0;3.0;78.9;186.0;198.0;12.69;13.2;Roof+detail-terrace_Roof;
+5.5;Dachflaechen Hamburg, Gebaeudeebene, mit ALKIS-Fallback;20.0;1.5;True;;227;;5.9;236;;5.8;;15685;6641;357.9;0.05;11.0;12.0;9.0;0.0;88.3;194.0;205.0;13.11;13.55;Roof+detail-terrace_Roof;detail_Roof

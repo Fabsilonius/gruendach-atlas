@@ -1,0 +1,5 @@
+﻿Stufe;TP;FP;FN;Precision;Recall;F1;IoU
+1  NDVI 0,10 roh;78;198;17;0,283;0,821;0,42;0,266
+2a NDVI + Plausibilisierung;70;152;25;0,315;0,737;0,442;0,283
+2b NDVI + vollstaendige Kaskade;34;25;61;0,576;0,358;0,442;0,283
+3  ML-Modell;85;16;10;0,842;0,895;0,867;0,766

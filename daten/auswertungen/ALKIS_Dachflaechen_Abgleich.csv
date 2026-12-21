@@ -1,0 +1,21 @@
+Kennzahl;ALKIS 2022;ALKIS 2024;ALKIS 2026
+Bezugsraum;WHB_Umring (51,6 km²);;
+Gebaeude gesamt;12959;13182;13183
+mit Dachflaechen-Match (ID-Join gebaeude_id = ALKIS-OID);9859;9690;9597
+Match-Quote roh;76,1%;73,5%;72,8%
+ohne Match: Gartenhaus/Wochenendhaus (gebaeudefunktion 1313);2237;2440;2472
+ohne Match: uebrige;863;1052;1114
+Match-Quote ohne Gartenhaeuser;91,8%;;
+Match-Quote ohne Gartenhaeuser, >= 20 m²;92,4%;;
+Restluecke >= 20 m² (ohne Gartenhaeuser);703;;
+Restluecke Flachdach & >= 20 m² (ALKIS-Fallback noetig);255;;
+;;;
+ZIEL ALKIS: dachform=1000 & >= 20 m² (Gebaeude);3542;3616;3633
+ZIEL ALKIS: Flaeche (ha);199,2;199,8;203,7
+ZIEL Dachflaechen: Gebaeude mit >= 20 m² Flachdachanteil;4860;4778;4724
+ZIEL Dachflaechen: flache Teilflaechen;18698;18442;18326
+ZIEL Dachflaechen: Flaeche (ha);207,3;203,2;201,9
+;;;
+WGA_v4 Potenzialflaechen gesamt;;;3633
+davon Gartenhaus (1313) - in Dachflaechen nicht enthalten;;;165
+WGA_v4 Gruendaecher: Gartenhaus-Anteil;14 von 244;5 von 210;

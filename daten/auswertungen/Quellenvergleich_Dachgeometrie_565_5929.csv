@@ -1,0 +1,10 @@
+Quelle;Bezug;Objekte;Flaeche_m2;Median_m2;Zeitreihe;Objekt-ID stabil;Dachattribute
+OSM 2022-01-01;Gebaeudegrundriss;484;209868;214;ja (Kartierungsstand);nein;nein
+OSM 2024-01-01;Gebaeudegrundriss;481;188104;210;ja (Kartierungsstand);nein;nein
+OSM 2026 (aktuell);Gebaeudegrundriss;563;186667;177;ja (Kartierungsstand);nein;nein
+ALKIS 2022-04-02;Gebaeudegrundriss;636;188457;114;ja (quartalsweise);ja;dachform, grundflaeche
+ALKIS 2024-07-09;Gebaeudegrundriss;639;188888;112;ja (quartalsweise);ja;dachform, grundflaeche
+Dachflaechen HH (alle Layer);Dachteilflaeche;11095;214350;;nein (ein Stichtag);gebaeude_id = ALKIS-OID;dachneig, ausrichtung, dachfl_2d/3d, z
+Dachflaechen HH (layer=Roof);Dachteilflaeche;4501;190875;;nein (ein Stichtag);gebaeude_id = ALKIS-OID;dachneig, ausrichtung, dachfl_2d/3d, z
+Dachflaechen HH (Aufbauten);Schornstein/Gaube/Attika/Oberlicht;6594;23476;;nein;;
+Dachflaechen HH zu Gebaeude aggregiert;Gebaeude;1026;190875;;nein;ja;abgeleitet

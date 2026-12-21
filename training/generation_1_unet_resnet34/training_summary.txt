@@ -1,0 +1,10 @@
+Training completed on: 2026-03-06 12:19:44
+Architecture: unet
+Encoder: resnet34
+Total epochs: 15
+Best validation IoU: 0.7582
+Final validation IoU: 0.6988
+Final validation F1: 0.7552
+Final validation Precision: 0.9053
+Final validation Recall: 0.7544
+Final validation loss: 0.1471

@@ -1,0 +1,19 @@
+Bezugsgeometrie;Verfahren;N;GT;TP;FP;FN;Precision;Recall;F1;erkannt_ha;MatchArea_%;FPArea_%
+ALKIS-Gebaeude (>=20 m²) — bisher;NDVI roh (0,10);1288;98;79;193;19;0,290;0,806;0,427;4,95;61,5;60,8
+ALKIS-Gebaeude (>=20 m²) — bisher;NDVI + Kaskade;1288;98;34;26;64;0,567;0,347;0,430;1,88;42,3;29,1
+ALKIS-Gebaeude (>=20 m²) — bisher;ML-Modell;1288;98;86;15;12;0,851;0,878;0,864;3,07;76,9;20,9
+Dachflaechen, Gebaeudeebene (>=20 m²) — neu;NDVI roh (0,10);1634;96;86;316;10;0,214;0,896;0,345;5,50;64,0;67,1
+Dachflaechen, Gebaeudeebene (>=20 m²) — neu;NDVI + Kaskade;1634;96;48;37;48;0,565;0,500;0,530;1,92;48,7;28,4
+Dachflaechen, Gebaeudeebene (>=20 m²) — neu;ML-Modell;1634;96;87;14;9;0,861;0,906;0,883;2,75;77,3;20,3
+Dachflaechen, Teilflaechenebene (>=20 m²) — verworfen;NDVI roh (0,10);3804;152;130;510;22;0,203;0,855;0,328;;;
+Dachflaechen, Teilflaechenebene (>=20 m²) — verworfen;NDVI + Kaskade;3804;152;82;46;70;0,641;0,539;0,586;;;
+Dachflaechen, Teilflaechenebene (>=20 m²) — verworfen;ML-Modell;3804;152;123;26;29;0,826;0,809;0,817;;;
+;;;;;;;;;;;;
+Referenzflaeche ALKIS-Geometrie;;;;;;;;;3,16 ha;;
+Referenzflaeche Dachflaechen-Geometrie;;;;;;;;;2,83 ha;;
+;;;;;;;;;;;;
+je Jahrgang (Dachflaechen, Gebaeudeebene);;;;;;;P;R;F1;;;
+2022 unbelaubt;NDVI + Kaskade;;;;;;0,574;0,646;0,608;;;
+2022 unbelaubt;ML-Modell;;;;;;0,833;0,938;0,882;;;
+2024 belaubt;NDVI + Kaskade;;;;;;0,548;0,354;0,430;;;
+2024 belaubt;ML-Modell;;;;;;0,894;0,875;0,884;;;

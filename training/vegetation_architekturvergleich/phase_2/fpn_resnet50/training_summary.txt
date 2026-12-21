@@ -1,0 +1,10 @@
+Training completed on: 2026-07-15 19:35:21
+Architecture: fpn
+Encoder: resnet50
+Total epochs: 30
+Best validation IoU: 0.8546
+Final validation IoU: 0.8427
+Final validation F1: 0.8715
+Final validation Precision: 0.9426
+Final validation Recall: 0.8897
+Final validation loss: 0.0249
