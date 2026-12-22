@@ -57,7 +57,7 @@ def kennzahlen_bestand(ps):
 
 
 def main():
-    # --- Bestand vorher / nachher ---------------------------------------
+    # Bestand vorher / nachher
     alt = {j: props(j, ALT_BESTAND) for j in ("2022", "2024")}
     neu = {j: props(j, DATA) for j in ("2022", "2024")}
     ids = lambda ps: {p["oid"] for p in ps if p["klasse"] == "gruendach"}
@@ -65,7 +65,7 @@ def main():
     entfernt22 = ids(alt["2022"]) - ids(neu["2022"])
     print(f"Gründächer entfernt  2022: {len(entfernt22)}   2024: {len(entfernt24)}")
 
-    # --- Potenzial ------------------------------------------------------
+    # Potenzial
     pfad = DATA / "potenzialflaechen.geojson"
     pot = lade(ALT / "potenzialflaechen_v6.3.geojson")
     geaendert = 0
@@ -80,7 +80,7 @@ def main():
     ps = [f["properties"] for f in pot["features"]]
     frei = [p for p in ps if p["status"] != "begruent"]
 
-    # --- Kennzahlen -----------------------------------------------------
+    # Kennzahlen
     stat = lade(ALT / "statistik_v6.3.json")
     stat["version"] = VERSION
     k = {j: kennzahlen_bestand(neu[j]) for j in neu}

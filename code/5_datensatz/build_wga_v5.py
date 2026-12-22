@@ -234,9 +234,7 @@ def main():
     print(f"Dachflächen: {len(alle_teil)} Teilflächen, davon {len(teil)} im Umring, "
           f"{len(geb)} Gebäude im Lookup")
 
-    # ------------------------------------------------------------------
     # Ebene 1 — Gründachbestand je Jahrgang
-    # ------------------------------------------------------------------
     bestand = {}
     for jahr, jahrgang in [("2022", "2022_unbelaubt"), ("2024", "2024_belaubt")]:
         alkis = lade_alkis(jahr, umring)
@@ -279,9 +277,7 @@ def main():
 
     statistik["bestand"] = bestand
 
-    # ------------------------------------------------------------------
     # Ebene 2 — aktuelles Potenzial, je Dachteilfläche
-    # ------------------------------------------------------------------
     alkis_akt = lade_alkis("2026", umring)
     keine_laube = set(alkis_akt[alkis_akt.gebaeudefunktion != GARTENHAUS].oid)
     bekannt = set(teil.gebaeude_id)

@@ -143,7 +143,7 @@ def main():
     def urteil(oid, jahr):
         return p.loc[oid, f"urteil_{jahr}"] if oid in p.index else None
 
-    # --- Bestand 2022: geprüfter Ausgangsbestand --------------------------
+    # Bestand 2022: geprüfter Ausgangsbestand
     kandidaten = set(p.index) | set(modell["2022"].index) | set(modell["2024"].index)
     ist22 = {o for o in kandidaten if existiert(o, "2022")
              and (urteil(o, "2022") == JA
@@ -151,7 +151,7 @@ def main():
     unklar22 = {o for o in kandidaten if existiert(o, "2022")
                 and urteil(o, "2022") == UNKLAR and o not in ist22}
 
-    # --- Bestand 2024: Fortschreibung ------------------------------------
+    # Bestand 2024: Fortschreibung
     rueckbau = {o for o in ist22 if urteil(o, "2024") == NEIN}
     weg24 = {o for o in ist22 if not existiert(o, "2024")}
     zugang = {o for o in kandidaten if o not in ist22 and existiert(o, "2024")

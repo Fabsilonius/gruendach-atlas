@@ -37,7 +37,7 @@ from pathlib import Path
 
 import geopandas as gpd
 
-# --- Einstellung ---------------------------------------------------------
+# Einstellung
 # Mindestbreite in Metern. Flächen, die nirgends so breit sind, fallen weg.
 MINDESTBREITE = 2.0
 
@@ -85,7 +85,7 @@ def main():
         print(f"      entfernte Fläche: {raus['netto_m2'].sum() / 10000:.1f} ha"
               f"  (Median {raus['netto_m2'].median():.1f} m² je Fläche)")
 
-    # --- Kennzahlen neu bilden -------------------------------------------
+    # Kennzahlen neu bilden
     # Die Sidebar liest diese Werte aus statistik.json. Würden sie stehen
     # bleiben, zeigte die Anwendung Zahlen zu Flächen, die sie nicht mehr
     # darstellt.

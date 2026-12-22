@@ -94,7 +94,7 @@ def kennzahlen(p):
     v = p[p.gruppe == "verdacht"]
     s = p[p.gruppe == "stichprobe"]
 
-    # --- 1. Korrekturquote -------------------------------------------------
+    # 1. Korrekturquote
     def geaendert(row, jahr):
         urteil = row[f"urteil_{jahr}"]
         if urteil not in (JA, NEIN):      # leer oder nicht bewertbar
@@ -111,11 +111,11 @@ def kennzahlen(p):
         vergleich_berlin_2020_prozent=57.4,
     )
 
-    # --- 2. Fehlerverteilung ----------------------------------------------
+    # 2. Fehlerverteilung
     fk = p.fehlerkategorie.replace("", "(leer)").value_counts()
     erg["fehlerkategorien"] = {k: int(x) for k, x in fk.items()}
 
-    # --- 3. Untererfassung aus der Stichprobe ------------------------------
+    # 3. Untererfassung aus der Stichprobe
     # Die Stichprobe ist aus den nie erkannten Gebäuden gezogen. Jedes dort
     # gefundene Gründach steht für rund 29 weitere im Gebiet, deshalb wird das
     # Konfidenzintervall mitgeführt: bei so kleinen Fallzahlen ist der
@@ -144,7 +144,7 @@ def kennzahlen(p):
                         "Intervall ist weit, weil die Trefferzahl klein ist.")
         erg["untererfassung"] = u
 
-    # --- 3b. Trefferquote im sicheren Bereich (Priorität 3) ----------------
+    # 3b. Trefferquote im sicheren Bereich (Priorität 3)
     p3 = v[v.prio == 3]
     if len(p3):
         t = {}
@@ -160,7 +160,7 @@ def kennzahlen(p):
                         "veröffentlichten Bestands.")
         erg["sicherer_bereich"] = t
 
-    # --- 4. Nachweisgrenze vor und nach der Nachkartierung -----------------
+    # 4. Nachweisgrenze vor und nach der Nachkartierung
     def zaehle(jahr, korrigiert):
         if not korrigiert:
             return int((p[f"modell_{jahr}"] == "gruendach").sum())
@@ -181,7 +181,7 @@ def kennzahlen(p):
         hinweis="Bezogen auf die geprüfte Menge, nicht auf das gesamte Gebiet.",
     )
 
-    # --- 5. Wechselbilanz --------------------------------------------------
+    # 5. Wechselbilanz
     # Die tragende Kennzahl des Kapitels: Wie viele der vom Modell gemeldeten
     # Jahrgangswechsel hält die visuelle Prüfung für echte Veränderungen?
     b = p[p.urteil_2022.isin([JA, NEIN]) & p.urteil_2024.isin([JA, NEIN])]
@@ -209,7 +209,7 @@ def kennzahlen(p):
                     "Jahrgänge bewertbar.",
         )
 
-    # --- 6. Modellgüte je Jahrgang ----------------------------------------
+    # 6. Modellgüte je Jahrgang
     guete = {}
     for jahr in ["2022", "2024"]:
         s = p[p[f"urteil_{jahr}"].isin([JA, NEIN])]
@@ -230,7 +230,7 @@ def kennzahlen(p):
                         "vergleichbar.")
     erg["modellguete_je_jahrgang"] = guete
 
-    # --- 7. Bestandsbilanz: zwei Aufnahmen gegen Fortschreibung -----------
+    # 7. Bestandsbilanz: zwei Aufnahmen gegen Fortschreibung
     # Beide Wege sind vertretbar. Sie werden nebeneinandergestellt, weil ihr
     # Abstand die eigentliche Unsicherheit sichtbar macht.
     b22 = v.urteil_2022 == JA
