@@ -8,3 +8,10 @@ __pycache__/
 *.gpkg
 *.zip
 .env
+
+# Trainingsdaten und Annotationen bleiben privat
+**/labels/
+**/masks*/
+**/annotations/
+**/training_data/
+GT_*
