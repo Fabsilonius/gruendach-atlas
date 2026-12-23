@@ -5,8 +5,7 @@ Wilhelmsburger Gründach-Atlas als Werkzeug der Stadtplanung**
 Masterthesis Stadtplanung, Technische Hochschule Lübeck (2026) · Fabian Schlag
 
 [**Atlas öffnen**](https://fabsilonius.github.io/gruendach-atlas-v6/) ·
-[**Zusammenfassung (PDF)**](zusammenfassung/Zusammenfassung.pdf) ·
-[Vorgängerfassung v5.5](https://fabsilonius.github.io/gruendach-atlas-v5/)
+[**Zusammenfassung (PDF)**](zusammenfassung/Zusammenfassung.pdf)
 
 ![Oberfläche des Atlas mit Bestandsebene](docs/img/atlas.png)
 
