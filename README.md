@@ -99,7 +99,9 @@ cp config/config.example.yaml config/config.yaml   # Pfade anpassen
 
 python -m greenroof prepare vegetation
 python -m greenroof train vegetation
+python -m greenroof predict vegetation test
 python -m greenroof predict vegetation campaign_a
+python -m greenroof predict vegetation campaign_b
 python -m greenroof baseline ndvi test
 python -m greenroof evaluate
 python -m greenroof inventory
