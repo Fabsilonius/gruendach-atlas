@@ -1,0 +1,12 @@
+geoai-py==0.41.2
+geopandas>=1.0
+numpy
+pandas
+pyyaml
+rasterio>=1.3
+scipy
+shapely>=2.0
+
+# only for the SAM 3 baseline
+transformers
+pillow

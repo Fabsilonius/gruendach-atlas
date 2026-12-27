@@ -1,0 +1,14 @@
+target,experiment,architecture,encoder,epochs,best_val_iou,final_val_iou,final_val_f1
+vegetation,final,unet,efficientnet-b3,200,0.9393,0.9388,0.9639
+roofs,final,fpn,efficientnet-b3,200,0.9048,0.9007,0.9235
+roofs,final,instance segmentation,,200,0.8483,0.8483,
+vegetation,architecture comparison,unet,efficientnet-b3,30,0.8802,0.8802,0.9061
+vegetation,architecture comparison,fpn,resnet50,30,0.8546,0.8427,0.8715
+vegetation,architecture comparison,fpn,efficientnet-b3,30,0.8460,0.8460,0.8749
+vegetation,architecture comparison,fpn,resnet34,12,0.7973,0.7936,0.8258
+vegetation,architecture comparison,unet,resnet50,30,0.7918,0.7621,0.7940
+vegetation,architecture comparison,unetplusplus,resnet34,12,0.7643,0.7133,0.7511
+vegetation,architecture comparison,unet,resnet34,12,0.7605,0.7448,0.7793
+vegetation,architecture comparison,deeplabv3,resnet34,12,0.7218,0.6254,0.6598
+vegetation,channels RGB,unet,efficientnet-b3,30,0.9468,0.9468,0.9542
+vegetation,channels RGBI,unet,efficientnet-b3,30,0.9494,0.9382,0.9458

@@ -1,0 +1,4 @@
+method,precision,recall,f1
+"U-Net, EfficientNet-B3",0.861,0.906,0.883
+NDVI with filter cascade,0.565,0.500,0.530
+NDVI threshold 0.10,0.214,0.896,0.345

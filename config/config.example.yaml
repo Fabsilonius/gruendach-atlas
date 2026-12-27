@@ -1,0 +1,88 @@
+# Example configuration. Copy to config/config.yaml and adapt the paths.
+# All paths are relative to the working directory; <campaign> is one image survey.
+
+crs: EPSG:25832
+
+paths:
+  images: data/images        # train/*.tif and <campaign>/*.tif
+  labels: data/labels        # <target>/*.geojson, same file name as the image
+  roofs: data/roofs.gpkg     # official roof dataset, one polygon per roof part
+  patches: data/patches
+  models: models
+  output: output
+
+roofs:
+  id_field: gebaeude_id      # links roof parts to one building
+  slope_field: dachneig
+  max_slope: 20              # degrees, for draft training labels only
+
+models:
+  vegetation:
+    task: semantic
+    labels: vegetation
+    architecture: unet
+    encoder: efficientnet-b3
+    channels: 3              # 3 = RGB, 4 = RGB + near infrared
+    classes: 2
+    patch_size: 512
+    stride: 256
+    batch_size: 8
+    epochs: 200
+    learning_rate: 0.001
+
+  roofs_semantic:
+    task: semantic
+    labels: roofs
+    architecture: fpn
+    encoder: efficientnet-b3
+    channels: 3
+    classes: 3               # background, roof, ignore
+    ignore_index: 2
+    patch_size: 512
+    stride: 256
+    batch_size: 8
+    epochs: 200
+    learning_rate: 0.001
+
+  roofs_instance:
+    task: instance
+    labels: roofs
+    channels: 3
+    classes: 2
+    patch_size: 512
+    stride: 256
+    batch_size: 4
+    epochs: 200
+    learning_rate: 0.005
+
+inference:
+  window_size: 512
+  overlap: 256
+  batch_size: 4
+  min_area: 2.0              # m², smaller polygons are dropped
+
+baselines:
+  ndvi:
+    red_band: 1
+    nir_band: 4
+    threshold: 0.10
+  sam3:
+    checkpoint: facebook/sam3   # gated model, requires a Hugging Face login
+    prompt: vegetation
+    window_size: 1024
+    overlap: 128
+    score: 0.3
+
+evaluation:
+  reference: data/labels/test/vegetation.geojson
+  roofs: data/labels/test/roofs.geojson
+  predictions:
+    unet: output/vegetation/test.geojson
+    ndvi: output/ndvi/test.geojson
+    sam3: output/sam3/test.geojson
+
+inventory:
+  model: vegetation
+  campaigns: [campaign_a, campaign_b]
+  min_roof_area: 20          # m²
+  min_green_share: 0.20      # share of the roof covered by vegetation

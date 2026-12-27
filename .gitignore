@@ -1,0 +1,23 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pth
+*.tif
+*.tiff
+*.xyz
+*.gpkg
+*.zip
+.env
+
+# Trainingsdaten und Annotationen bleiben privat
+**/labels/
+**/masks*/
+**/annotations/
+**/training_data/
+GT_*
+
+# Lokale Daten, Modelle und Einstellungen
+/data/
+/models/
+/output/
+config/config.yaml
